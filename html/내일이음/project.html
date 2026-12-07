@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>사업소개 - 충청권 내일이음</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner-wrap">
+      <div class="header-inner flex-between">
+        <div class="header-left">
+          <a href="index.html" class="brand-logo">
+            <img src="./images/logo_ver2.png" alt="충청권 내일이음" class="brand-logo-img">
+          </a>
+
+          <span class="header-tagline-bar" aria-hidden="true"></span>
+          <p class="header-tagline">첨단바이오헬스 · 미래모빌리티 성장산업 일자리 플랫폼</p>
+        </div>
+
+        <div class="header-actions">
+          <a href="login.html" class="btn-auth-link">
+            <i data-lucide="user-circle-2"></i>
+            <span>로그인</span>
+          </a>
+          <a href="corporate.html" class="btn btn-dark btn-md">기업 서비스</a>
+        </div>
+
+        <div class="header-m-actions">
+          <button type="button" class="btn-m-icon" id="btnDrawerOpen" aria-label="메뉴 열기">
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="header-gnb" aria-label="주요 메뉴">
+      <div class="inner-wrap">
+        <ul class="gnb-list">
+          <li class="gnb-item">
+            <a href="project.html" class="gnb-link active" aria-current="page">사업소개</a>
+          </li>
+          <li class="gnb-sep" aria-hidden="true"></li>
+          <li class="gnb-item">
+            <a href="jobs.html" class="gnb-link">일자리 정보</a>
+          </li>
+          <li class="gnb-sep" aria-hidden="true"></li>
+          <li class="gnb-item">
+            <a href="notices.html" class="gnb-link">정책홍보 게시판</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <aside class="drawer-menu" id="drawerMenu" aria-label="모바일 전체 메뉴">
+      <div class="drawer-header flex-between">
+        <a href="index.html" class="brand-logo">
+          <img src="./images/logo_m.png" alt="충청권 내일이음" class="brand-logo-img drawer-logo-img">
+        </a>
+        <button type="button" class="btn-drawer-close" id="btnDrawerClose" aria-label="메뉴 닫기">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <div class="drawer-body">
+        <div class="drawer-auth-box">
+          <a href="login.html" class="btn btn-primary btn-drawer-auth">
+            <i data-lucide="user-circle-2"></i>
+            <span>로그인 / 회원가입</span>
+          </a>
+        </div>
+
+        <nav class="drawer-nav-group" aria-label="모바일 메뉴">
+          <a href="project.html" class="drawer-nav-item active" aria-current="page">
+            <span class="left-icon-text">
+              <i data-lucide="sparkles"></i>
+              <span>사업소개</span>
+            </span>
+            <span class="arrow-icon"><i data-lucide="chevron-right"></i></span>
+          </a>
+
+          <a href="jobs.html" class="drawer-nav-item">
+            <span class="left-icon-text">
+              <i data-lucide="briefcase"></i>
+              <span>일자리 정보</span>
+            </span>
+            <span class="arrow-icon"><i data-lucide="chevron-right"></i></span>
+          </a>
+
+          <a href="notices.html" class="drawer-nav-item">
+            <span class="left-icon-text">
+              <i data-lucide="megaphone"></i>
+              <span>정책홍보 게시판</span>
+            </span>
+            <span class="arrow-icon"><i data-lucide="chevron-right"></i></span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="drawer-footer">
+        <a href="corporate.html" class="btn btn-dark btn-drawer-corporate">
+          <span>기업 서비스</span>
+        </a>
+      </div>
+    </aside>
+  </header>
+
+  <main class="site-main">
+    <!-- 서브페이지 공통 타이틀 컴포넌트 (다른 서브·상세 페이지에서도 동일 구조 재사용) -->
+    <section class="sub-hero" aria-label="페이지 타이틀">
+      <div class="inner-wrap sub-hero-inner">
+        <nav class="sub-breadcrumb" aria-label="현재 위치">
+          <a href="index.html" class="sub-crumb-home" aria-label="홈">
+            <i data-lucide="home"></i>
+          </a>
+          <i data-lucide="chevron-right" class="sub-crumb-sep"></i>
+          <span class="sub-crumb-current">사업소개</span>
+        </nav>
+        <h1 class="sub-title">충청권 성장산업 내일(Job&amp;Future)이음 프로젝트</h1>
+        <p class="sub-desc">대전·세종·충북·충남 4개 시·도가 협력하여 첨단바이오헬스·미래모빌리티 산업의 인재양성부터 취업연계, 기업지원, 지역 정착까지 통합 지원하는 초광역 일자리 프로젝트입니다.</p>
+      </div>
+    </section>
+
+    <!-- 사업소개 본문 -->
+    <section class="sub-wrap">
+      <div class="inner-wrap">
+        <!-- 1. 상단 2단: 사업 개요 및 추진 목적(좌) + 2대 성장산업 카드(우) -->
+        <div class="proj-top-grid">
+          <article class="main-card proj-overview-card">
+            <h2 class="proj-card-heading">사업 개요 및 추진 목적</h2>
+            <p class="proj-overview-lead">
+              충청권 내일이음 일자리 플랫폼은 충청권 핵심 전략산업인 <strong class="text-bio">첨단바이오헬스</strong>와 <strong class="text-mobility">미래모빌리티</strong> 분야의 인력 미스매치를 해소하고, 지역 청년이 충청권의 우수한 혁신기업에서 성장하며 정주할 수 있는 광역 고용 생태계를 구축합니다.
+            </p>
+
+            <dl class="proj-spec-list">
+              <div class="proj-spec-row">
+                <dt class="proj-spec-dt">사업명</dt>
+                <dd class="proj-spec-dd">충청권 성장산업 내일(Job&amp;Future)이음 광역일자리 프로젝트</dd>
+              </div>
+              <div class="proj-spec-row">
+                <dt class="proj-spec-dt">추진주체</dt>
+                <dd class="proj-spec-dd">대전광역시·세종특별자치시·충청북도·충청남도 공동추진</dd>
+              </div>
+              <div class="proj-spec-row">
+                <dt class="proj-spec-dt">중점육성 산업</dt>
+                <dd class="proj-spec-dd">첨단바이오헬스(신약·GMP·의료기기)·미래모빌리티(전기차·이차전지·자율주행)</dd>
+              </div>
+              <div class="proj-spec-row">
+                <dt class="proj-spec-dt">지원대상</dt>
+                <dd class="proj-spec-dd">충청권 소재 대학(원)생·미취업 청년 구직자 및 성장산업 참여 중소·중견기업</dd>
+              </div>
+            </dl>
+          </article>
+
+          <div class="proj-side-industries">
+            <article class="main-card proj-side-card is-bio">
+              <div class="proj-side-head">
+                <span class="proj-side-ico is-bio" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round">
+                    <path d="M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9M9 6.5h6M9 17.5h6" />
+                  </svg>
+                </span>
+                <div class="proj-side-titles">
+                  <h3 class="proj-side-name">첨단바이오헬스</h3>
+                  <p class="proj-side-cluster">대덕특구·오송생명과학단지·세종테크밸리</p>
+                </div>
+              </div>
+              <p class="proj-side-desc">
+                바이오의약품 R&amp;D, GMP·배양·정제 생산, 체외진단·디지털 헬스케어, 유전체 분석 및 QA/RA 전문 인력을 양성하고 선도기업과 연결합니다.
+              </p>
+              <a href="jobs.html?industry=bio" class="proj-side-link is-bio">
+                <span>첨단바이오헬스 채용공고 보기</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+            </article>
+
+            <article class="main-card proj-side-card is-mobility">
+              <div class="proj-side-head">
+                <span class="proj-side-ico is-mobility" aria-hidden="true">
+                  <svg viewBox="0 0 26 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 13l2.2-5.5A2 2 0 0 1 8.1 6h9.8a2 2 0 0 1 1.9 1.5L22 13v4a1 1 0 0 1-1 1h-1.5a1 1 0 0 1-1-1v-1h-11v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-4z" />
+                    <circle cx="7.5" cy="12.5" r="1.2" fill="currentColor" stroke="none" />
+                    <circle cx="18.5" cy="12.5" r="1.2" fill="currentColor" stroke="none" />
+                  </svg>
+                </span>
+                <div class="proj-side-titles">
+                  <h3 class="proj-side-name">미래모빌리티</h3>
+                  <p class="proj-side-cluster">오창 이차전지·천안·아산 전장·세종 자율주행</p>
+                </div>
+              </div>
+              <p class="proj-side-desc">
+                친환경 전기차 전장·BMS 소프트웨어, 이차전지 셀·공정, 자율주행 인지·AI 및 스마트 관제 플랫폼 분야의 현장 실무 인재를 집중 육성합니다.
+              </p>
+              <a href="jobs.html?industry=mobility" class="proj-side-link is-mobility">
+                <span>미래모빌리티 채용공고 보기</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <!-- 2. 4대 핵심 추진과제 -->
+        <div class="proj-sec-block">
+          <div class="proj-sec-head">
+            <h2 class="proj-sec-title">4대 핵심 추진과제</h2>
+            <p class="proj-sec-sub">인재양성부터 기업지원, 지역 정착까지 단계별 맞춤 프로그램을 운영합니다.</p>
+          </div>
+
+          <div class="proj-task-grid">
+            <article class="main-card proj-task-card">
+              <span class="proj-task-num">01.</span>
+              <h3 class="proj-task-title">맞춤형 인재양성</h3>
+              <p class="proj-task-desc">충청권 대학·연구기관과 공동으로 바이오 GMP·공정, 전기차 SW, 자율주행 실무 교육과정을 운영합니다.</p>
+            </article>
+
+            <article class="main-card proj-task-card">
+              <span class="proj-task-num">02.</span>
+              <h3 class="proj-task-title">Pre-인턴십 및 취업연계</h3>
+              <p class="proj-task-desc">현장실습(Pre-인턴십)부터 온·오프라인 일자리박람회, 1:1 취업 매칭까지 구직자와 지역 혁신기업을 직접 연결합니다.</p>
+            </article>
+
+            <article class="main-card proj-task-card">
+              <span class="proj-task-num">03.</span>
+              <h3 class="proj-task-title">기업성장·고용환경 지원</h3>
+              <p class="proj-task-desc">참여기업의 채용 장려금, 신입 온보딩 프로그램, 근무환경 개선을 지원해 양질의 일자리를 창출합니다.</p>
+            </article>
+
+            <article class="main-card proj-task-card">
+              <span class="proj-task-num">04.</span>
+              <h3 class="proj-task-title">청년 지역 정착 패키지</h3>
+              <p class="proj-task-desc">대전·세종·충북·충남 4개 시·도가 연계한 주거·교통·근속지원으로 인재의 안정적인 충청권 정착을 돕습니다.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- 3. 충청권 4개 시·도 거점 협력망 -->
+        <div class="proj-sec-block">
+          <div class="proj-sec-head">
+            <h2 class="proj-sec-title">충청권 4개 시·도 거점 협력망</h2>
+            <p class="proj-sec-sub">각 지자체의 전략 산업단지와 연구 거점을 하나의 일자리 네트워크로 연결합니다.</p>
+          </div>
+
+          <div class="proj-hub-grid">
+            <article class="main-card proj-hub-card">
+              <div class="proj-hub-top">
+                <div class="proj-hub-head">
+                  <span class="proj-hub-ico" aria-hidden="true"><i data-lucide="compass"></i></span>
+                  <h3 class="proj-hub-city">대전광역시</h3>
+                </div>
+                <span class="proj-hub-stat">참여기업 48개사 · 채용중 3건</span>
+              </div>
+              <p class="proj-hub-spot">대덕연구개발특구·신동/둔곡 지구</p>
+              <p class="proj-hub-field">중점 분야: 바이오 신약R&amp;D·자율주행 센서/SW</p>
+              <div class="proj-hub-foot">
+                <span class="proj-hub-note"><i data-lucide="check-circle-2"></i>초광역 인재매칭 및 정착지원 연계</span>
+                <a href="jobs.html?region=daejeon" class="proj-hub-link">
+                  <span>대전 채용 보기</span>
+                  <i data-lucide="arrow-right"></i>
+                </a>
+              </div>
+            </article>
+
+            <article class="main-card proj-hub-card">
+              <div class="proj-hub-top">
+                <div class="proj-hub-head">
+                  <span class="proj-hub-ico" aria-hidden="true"><i data-lucide="compass"></i></span>
+                  <h3 class="proj-hub-city">세종특별자치시</h3>
+                </div>
+                <span class="proj-hub-stat">참여기업 29개사 · 채용중 2건</span>
+              </div>
+              <p class="proj-hub-spot">세종 스마트국가산단·집현동 테크밸리</p>
+              <p class="proj-hub-field">중점 분야: 바이오 생산·규제자유특구·미래차 실증</p>
+              <div class="proj-hub-foot">
+                <span class="proj-hub-note"><i data-lucide="check-circle-2"></i>초광역 인재매칭 및 정착지원 연계</span>
+                <a href="jobs.html?region=sejong" class="proj-hub-link">
+                  <span>세종 채용 보기</span>
+                  <i data-lucide="arrow-right"></i>
+                </a>
+              </div>
+            </article>
+
+            <article class="main-card proj-hub-card">
+              <div class="proj-hub-top">
+                <div class="proj-hub-head">
+                  <span class="proj-hub-ico" aria-hidden="true"><i data-lucide="compass"></i></span>
+                  <h3 class="proj-hub-city">충청북도</h3>
+                </div>
+                <span class="proj-hub-stat">참여기업 54개사 · 채용중 5건</span>
+              </div>
+              <p class="proj-hub-spot">오송 생명과학단지·오창 이차전지 특화단지</p>
+              <p class="proj-hub-field">중점 분야: 바이오의약품·소재·전기차 배터리/전장</p>
+              <div class="proj-hub-foot">
+                <span class="proj-hub-note"><i data-lucide="check-circle-2"></i>초광역 인재매칭 및 정착지원 연계</span>
+                <a href="jobs.html?region=chungbuk" class="proj-hub-link">
+                  <span>충북 채용 보기</span>
+                  <i data-lucide="arrow-right"></i>
+                </a>
+              </div>
+            </article>
+
+            <article class="main-card proj-hub-card">
+              <div class="proj-hub-top">
+                <div class="proj-hub-head">
+                  <span class="proj-hub-ico" aria-hidden="true"><i data-lucide="compass"></i></span>
+                  <h3 class="proj-hub-city">충청남도</h3>
+                </div>
+                <span class="proj-hub-stat">참여기업 51개사 · 채용중 2건</span>
+              </div>
+              <p class="proj-hub-spot">천안·아산 미래모빌리티 클러스터</p>
+              <p class="proj-hub-field">중점 분야: 친환경차 부품·파워트레인·의료기기</p>
+              <div class="proj-hub-foot">
+                <span class="proj-hub-note"><i data-lucide="check-circle-2"></i>초광역 인재매칭 및 정착지원 연계</span>
+                <a href="jobs.html?region=chungnam" class="proj-hub-link">
+                  <span>충남 채용 보기</span>
+                  <i data-lucide="arrow-right"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 4. 참여 절차 안내 -->
+        <div class="proj-sec-block">
+          <div class="proj-sec-head">
+            <h2 class="proj-sec-title">참여 절차 안내</h2>
+            <p class="proj-sec-sub">구직자와 참여기업 모두 온라인 플랫폼을 통해 간편하게 참여할 수 있습니다.</p>
+          </div>
+
+          <div class="proj-step-grid">
+            <article class="main-card proj-step-card">
+              <span class="proj-step-tag"><i data-lucide="check-circle-2"></i>STEP 01</span>
+              <h3 class="proj-step-title">플랫폼 로그인 및 진로 탐색</h3>
+              <p class="proj-step-desc">구직자·참여기업 로그인 후 희망 산업(바이오헬스·미래모빌리티)과 근무 지역을 설정합니다.</p>
+            </article>
+
+            <article class="main-card proj-step-card">
+              <span class="proj-step-tag"><i data-lucide="check-circle-2"></i>STEP 02</span>
+              <h3 class="proj-step-title">직무교육·Pre-인턴십 참여</h3>
+              <p class="proj-step-desc">GMP 바이오공정, 자율주행·전장 SW 교육과 8~12주 기업 현장실습으로 실무 역량을 강화합니다.</p>
+            </article>
+
+            <article class="main-card proj-step-card">
+              <span class="proj-step-tag"><i data-lucide="check-circle-2"></i>STEP 03</span>
+              <h3 class="proj-step-title">충청권 혁신기업 채용연계</h3>
+              <p class="proj-step-desc">교육·인턴십 및 플랫폼 상시 채용공고를 통해 대전·세종·충북·충남 선도기업과 매칭합니다.</p>
+            </article>
+
+            <article class="main-card proj-step-card">
+              <span class="proj-step-tag"><i data-lucide="check-circle-2"></i>STEP 04</span>
+              <h3 class="proj-step-title">지역 정착 및 근속 지원</h3>
+              <p class="proj-step-desc">정규직 전환 후 청년 주거·근속장려금·기업 온보딩 지원으로 안정적 정착을 완성합니다.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- 5. 하단 바로가기 CTA 바 -->
+        <div class="main-card proj-bottom-cta">
+          <p class="proj-bottom-txt">현재 모집 중인 채용공고와 교육·지원사업 공고를 바로 확인해 보세요.</p>
+          <div class="proj-bottom-btns">
+            <a href="jobs.html" class="btn btn-navy btn-md">일자리 정보 바로가기</a>
+            <a href="notices.html" class="btn btn-light-line btn-md">정책홍보 게시판 보기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner-wrap">
+      <div class="footer-top flex-between">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <img src="./images/flogo_ver2.png" alt="충청권 내일이음 프로젝트" class="brand-logo-img">
+          </a>
+          <p class="footer-desc">충청북도 기업진흥원이 함께 만드는 충북 지역 우수 중소·중견기업 통합 온라인 채용관입니다.</p>
+        </div>
+
+        <div class="footer-selects">
+          <div class="footer-select-box">
+            <select class="footer-select" aria-label="바로가기" onchange="if(this.value) location.href=this.value;">
+              <option value="">바로가기</option>
+              <option value="project.html">사업소개</option>
+              <option value="jobs.html">일자리 정보</option>
+              <option value="notices.html">정책홍보 게시판</option>
+              <option value="corporate.html">기업 서비스</option>
+            </select>
+          </div>
+
+          <div class="footer-select-box">
+            <select class="footer-select" aria-label="고객센터" onchange="if(this.value) location.href=this.value;">
+              <option value="">고객센터</option>
+              <option value="notices.html">공지사항</option>
+              <option value="faq.html">자주묻는 질문</option>
+              <option value="resources.html">자료실</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom flex-between">
+        <p class="footer-copy">&copy; 2026 충청북도기업진흥원. All Rights Reserved.</p>
+        <div class="footer-terms">
+          <button type="button" class="btn-terms-modal" data-modal="modalTerms">이용약관</button>
+          <button type="button" class="btn-terms-modal text-strong" data-modal="modalPrivacy">개인정보처리방침</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 이용약관 팝업 모달 -->
+  <div class="site-modal" id="modalTerms">
+    <div class="modal-dim"></div>
+    <div class="modal-box">
+      <div class="modal-header flex-between">
+        <h3 class="modal-title">이용약관</h3>
+        <button type="button" class="btn-modal-close" aria-label="닫기"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-section-title">제 1 조 (목적)</p>
+        <p class="modal-text">본 약관은 충청권 내일이음 온라인 채용관(이하 "플랫폼")이 제공하는 모든 제반 서비스의 이용 조건 및 절차에 관한 사항을 규정함을 목적으로 합니다.</p>
+        <p class="modal-section-title">제 2 조 (회원의 의무)</p>
+        <p class="modal-text">회원은 관계 법령, 본 약관의 규정, 이용 안내 및 주의사항 등 플랫폼이 통지하는 사항을 준수하여야 하며, 기타 플랫폼의 업무에 방해되는 행위를 하여서는 안 됩니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 개인정보처리방침 팝업 모달 -->
+  <div class="site-modal" id="modalPrivacy">
+    <div class="modal-dim"></div>
+    <div class="modal-box">
+      <div class="modal-header flex-between">
+        <h3 class="modal-title">개인정보처리방침</h3>
+        <button type="button" class="btn-modal-close" aria-label="닫기"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-section-title">1. 개인정보의 수집 및 이용 목적</p>
+        <p class="modal-text">플랫폼은 구직자 회원가입, 입사지원 서비스 제공, 맞춤형 채용정보 추천 및 서비스 개선을 위해 최소한의 개인정보를 수집하고 있습니다.</p>
+        <p class="modal-section-title">2. 보유 및 이용 기간</p>
+        <p class="modal-text">회원 탈퇴 시 또는 수집 목적이 달성된 때에는 해당 정보를 지체 없이 파기합니다. 단, 관계 법령에 의해 보존할 필요가 있는 경우 지정된 기간 동안 보관합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/lucide.min.js"></script>
+  <script src="./js/style.js"></script>
+</body>
+</html>

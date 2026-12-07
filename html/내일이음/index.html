@@ -144,6 +144,316 @@
 
   <!-- 메인 콘텐츠 영역 (다음 단계에서 섹션별 추가) -->
   <main class="site-main">
+    <!-- 메인 비주얼 (히어로 배너) -->
+    <section class="hero-sec" aria-label="충청권 내일이음 일자리 플랫폼 메인 비주얼">
+      <div class="inner-wrap hero-inner">
+        <!-- 좌측 타이틀 영역 -->
+        <div class="hero-copy">
+          <h2 class="hero-title">
+            <span class="hero-title-top">충청권 내일이음</span>
+            <span class="hero-title-sub">일자리 플랫폼</span>
+          </h2>
+          <p class="hero-desc">
+            첨단바이오헬스 · 미래모빌리티 산업의<br>
+            일자리 창출과 지역 정착을 지원합니다.
+          </p>
+        </div>
+
+        <!-- 우측 충청권 4개 권역 정밀 지도 -->
+        <div class="hero-visual" aria-hidden="true">
+          <svg viewBox="0 0 640 460" fill="none" class="hero-map-svg">
+            <defs>
+              <linearGradient id="skyRegionGrad" x1="60" y1="50" x2="520" y2="390" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#64C4F7" />
+                <stop offset="55%" stop-color="#3BA8EC" />
+                <stop offset="100%" stop-color="#228EDB" />
+              </linearGradient>
+              <linearGradient id="deepRegionGrad" x1="250" y1="150" x2="360" y2="380" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#0E72D2" />
+                <stop offset="100%" stop-color="#0652A8" />
+              </linearGradient>
+              <filter id="mapGroupShadow" x="-12%" y="-12%" width="128%" height="132%">
+                <feDropShadow dx="0" dy="14" stdDeviation="11" flood-color="#093673" flood-opacity="0.18" />
+              </filter>
+              <g id="heroPinIcon">
+                <path class="pin-body" />
+              </g>
+            </defs>
+
+            <!-- 전체 맵 둥둥 부유 래퍼 -->
+            <g class="hero-map-float" filter="url(#mapGroupShadow)">
+              <!-- 충청남도 -->
+              <g class="map-region-node">
+                <path class="region-shape region-chungnam" />
+                <g class="region-label" transform="translate(148, 246)">
+                  <use href="#heroPinIcon" />
+                  <text x="15" y="9">충남</text>
+                </g>
+              </g>
+
+              <!-- 충청북도 -->
+              <g class="map-region-node">
+                <path class="region-shape region-chungbuk" />
+                <g class="region-label" transform="translate(382, 176)">
+                  <use href="#heroPinIcon" />
+                  <text x="15" y="9">충북</text>
+                </g>
+              </g>
+
+              <!-- 세종특별자치시 -->
+              <g class="map-region-node">
+                <path class="region-shape region-sejong" />
+                <g class="region-label" transform="translate(260, 204)">
+                  <use href="#heroPinIcon" />
+                  <text x="15" y="9">세종</text>
+                </g>
+              </g>
+
+              <!-- 대전광역시 -->
+              <g class="map-region-node">
+                <path class="region-shape region-daejeon" />
+                <g class="region-label" transform="translate(284, 302)">
+                  <use href="#heroPinIcon" />
+                  <text x="15" y="9">대전</text>
+                </g>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+    <!-- 주요 서비스 요약 (3열 카드 섹션) -->
+    <section class="main-cards-sec" aria-label="주요 서비스 요약">
+      <div class="inner-wrap">
+        <div class="main-cards-grid">
+          <!-- 1. 프로젝트 사업소개 -->
+          <article class="main-card card-project">
+            <div class="card-project-top">
+              <div class="main-card-head">
+                <h2 class="main-card-title">프로젝트 사업소개</h2>
+                <a href="project.html" class="main-card-more">
+                  <span>더보기</span>
+                  <i data-lucide="chevron-right"></i>
+                </a>
+              </div>
+
+              <div class="project-info-box">
+                <h3 class="project-info-title">충청권 성장산업 내일(Job&amp;Future)이음 프로젝트</h3>
+                <div class="project-info-row">
+                  <p class="project-info-desc">
+                    대전·세종·충북·충남이 협력하여<br>
+                    첨단바이오헬스·미래모빌리티<br> 산업의 인재양성, 취업연계, 기업지원을<br> 
+                    통해 지역 일자리 창출과 정착을<br> 
+                    지원합니다.
+                  </p>
+                  <div class="project-city-deco" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 일자리 정보 연동 산업 탭 버튼 (기본: 첨단바이오헬스 활성) -->
+            <div class="project-tab-btns" role="tablist" aria-label="성장산업 분야 선택">
+              <button
+                type="button"
+                role="tab"
+                class="btn-industry-tab tab-bio is-active js-industry-tab"
+                data-industry="bio"
+                aria-selected="true"
+                aria-controls="jobPanelBio"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+                  <path d="M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9M9 6.5h6M9 17.5h6" />
+                </svg>
+                <span>첨단바이오헬스</span>
+              </button>
+
+              <button
+                type="button"
+                role="tab"
+                class="btn-industry-tab tab-mobility js-industry-tab"
+                data-industry="mobility"
+                aria-selected="false"
+                aria-controls="jobPanelMobility"
+              >
+                <svg viewBox="0 0 26 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 13l2.2-5.5A2 2 0 0 1 8.1 6h9.8a2 2 0 0 1 1.9 1.5L22 13v4a1 1 0 0 1-1 1h-1.5a1 1 0 0 1-1-1v-1h-11v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-4z" />
+                  <circle cx="7.5" cy="12.5" r="1.2" fill="currentColor" stroke="none" />
+                  <circle cx="18.5" cy="12.5" r="1.2" fill="currentColor" stroke="none" />
+                </svg>
+                <span>미래모빌리티</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 2. 일자리 정보 (최대 3개 / 산업 탭 연동) -->
+          <article class="main-card card-jobs">
+            <div class="main-card-head">
+              <h2 class="main-card-title">일자리 정보</h2>
+              <a href="jobs.html" class="main-card-more">
+                <span>더보기</span>
+                <i data-lucide="chevron-right"></i>
+              </a>
+            </div>
+
+            <!-- 패널 1: 첨단바이오헬스 (기본 노출, 최대 3건) -->
+            <div id="jobPanelBio" role="tabpanel" class="job-tab-panel js-job-panel" data-industry="bio">
+              <ul class="job-mini-list">
+                <li class="job-mini-item">
+                  <a href="jobs.html" class="job-mini-link">
+                    <div class="job-mini-info">
+                      <span class="job-mini-corp">(주)충북바이오팜</span>
+                      <h3 class="job-mini-title">바이오의약품 품질관리(QC) 연구원 채용</h3>
+                      <div class="job-mini-meta">
+                        <span class="job-mini-loc"><i data-lucide="map-pin"></i>충북</span>
+                        <span class="badge-industry badge-bio">첨단바이오헬스</span>
+                      </div>
+                    </div>
+                    <div class="job-mini-side">
+                      <span class="badge-recruit">채용중</span>
+                      <i data-lucide="chevron-right"></i>
+                    </div>
+                  </a>
+                </li>
+                <li class="job-mini-item">
+                  <a href="jobs.html" class="job-mini-link">
+                    <div class="job-mini-info">
+                      <span class="job-mini-corp">(주)대덕헬스케어랩</span>
+                      <h3 class="job-mini-title">체외진단 의료기기 임상·인허가 담당자</h3>
+                      <div class="job-mini-meta">
+                        <span class="job-mini-loc"><i data-lucide="map-pin"></i>대전</span>
+                        <span class="badge-industry badge-bio">첨단바이오헬스</span>
+                      </div>
+                    </div>
+                    <div class="job-mini-side">
+                      <span class="badge-recruit">채용중</span>
+                      <i data-lucide="chevron-right"></i>
+                    </div>
+                  </a>
+                </li>
+                <li class="job-mini-item">
+                  <a href="jobs.html" class="job-mini-link">
+                    <div class="job-mini-info">
+                      <span class="job-mini-corp">(주)오송셀테라퓨틱스</span>
+                      <h3 class="job-mini-title">세포배양 공정개발 및 생산기술 엔지니어</h3>
+                      <div class="job-mini-meta">
+                        <span class="job-mini-loc"><i data-lucide="map-pin"></i>충북</span>
+                        <span class="badge-industry badge-bio">첨단바이오헬스</span>
+                      </div>
+                    </div>
+                    <div class="job-mini-side">
+                      <span class="badge-recruit">채용중</span>
+                      <i data-lucide="chevron-right"></i>
+                    </div>
+                  </a>
+                </li>
+                <!-- 데이터 없을 때 (공고 0건 시 is-hidden 제거하여 노출) -->
+                <li class="no-data is-hidden">등록된 첨단바이오헬스 채용공고가 없습니다.</li>
+              </ul>
+            </div>
+
+            <!-- 패널 2: 미래모빌리티 (탭 전환 노출, 최대 3건) -->
+            <div id="jobPanelMobility" role="tabpanel" class="job-tab-panel js-job-panel is-hidden" data-industry="mobility">
+              <ul class="job-mini-list">
+                <li class="job-mini-item">
+                  <a href="jobs.html" class="job-mini-link">
+                    <div class="job-mini-info">
+                      <span class="job-mini-corp">(주)세종자율주행기술</span>
+                      <h3 class="job-mini-title">자율주행 센서퓨전·인지 알고리즘 개발자</h3>
+                      <div class="job-mini-meta">
+                        <span class="job-mini-loc"><i data-lucide="map-pin"></i>세종</span>
+                        <span class="badge-industry badge-mobility">미래모빌리티</span>
+                      </div>
+                    </div>
+                    <div class="job-mini-side">
+                      <span class="badge-recruit">채용중</span>
+                      <i data-lucide="chevron-right"></i>
+                    </div>
+                  </a>
+                </li>
+                <li class="job-mini-item">
+                  <a href="jobs.html" class="job-mini-link">
+                    <div class="job-mini-info">
+                      <span class="job-mini-corp">(주)충남이모빌리티</span>
+                      <h3 class="job-mini-title">전기차 구동모터·인버터 제어 설계 연구원</h3>
+                      <div class="job-mini-meta">
+                        <span class="job-mini-loc"><i data-lucide="map-pin"></i>충남</span>
+                        <span class="badge-industry badge-mobility">미래모빌리티</span>
+                      </div>
+                    </div>
+                    <div class="job-mini-side">
+                      <span class="badge-recruit">채용중</span>
+                      <i data-lucide="chevron-right"></i>
+                    </div>
+                  </a>
+                </li>
+                <li class="job-mini-item">
+                  <a href="jobs.html" class="job-mini-link">
+                    <div class="job-mini-info">
+                      <span class="job-mini-corp">(주)천안배터리시스템</span>
+                      <h3 class="job-mini-title">차세대 이차전지 팩 열관리 시스템 엔지니어</h3>
+                      <div class="job-mini-meta">
+                        <span class="job-mini-loc"><i data-lucide="map-pin"></i>충남</span>
+                        <span class="badge-industry badge-mobility">미래모빌리티</span>
+                      </div>
+                    </div>
+                    <div class="job-mini-side">
+                      <span class="badge-recruit">채용중</span>
+                      <i data-lucide="chevron-right"></i>
+                    </div>
+                  </a>
+                </li>
+                <!-- 데이터 없을 때 (공고 0건 시 is-hidden 제거하여 노출) -->
+                <li class="no-data is-hidden">등록된 미래모빌리티 채용공고가 없습니다.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 3. 정책홍보 게시판 (최대 4개) -->
+          <article class="main-card card-notices">
+            <div class="main-card-head">
+              <h2 class="main-card-title">정책홍보 게시판</h2>
+              <a href="notices.html" class="main-card-more">
+                <span>더보기</span>
+                <i data-lucide="chevron-right"></i>
+              </a>
+            </div>
+
+            <ul class="notice-mini-list">
+              <li class="notice-mini-item">
+                <a href="notices.html" class="notice-mini-link">
+                  <span class="badge-notice badge-guide">사업안내</span>
+                  <h3 class="notice-mini-title">2026년 충청권 성장산업 내일이음 프로젝트 참여기업 모집 안내</h3>
+                  <time datetime="2026-12-04" class="notice-mini-date">2026.12.04</time>
+                </a>
+              </li>
+              <li class="notice-mini-item">
+                <a href="notices.html" class="notice-mini-link">
+                  <span class="badge-notice badge-recruit-notice">모집공고</span>
+                  <h3 class="notice-mini-title">첨단바이오헬스·미래모빌리티 청년 인재양성 교육생 모집</h3>
+                  <time datetime="2026-11-28" class="notice-mini-date">2026.11.28</time>
+                </a>
+              </li>
+              <li class="notice-mini-item">
+                <a href="notices.html" class="notice-mini-link">
+                  <span class="badge-notice badge-policy">정책소식</span>
+                  <h3 class="notice-mini-title">충청권 4개 시·도 광역 연계 지역정착 지원금 제도 안내</h3>
+                  <time datetime="2026-11-20" class="notice-mini-date">2026.11.20</time>
+                </a>
+              </li>
+              <li class="notice-mini-item">
+                <a href="notices.html" class="notice-mini-link">
+                  <span class="badge-notice badge-guide">사업안내</span>
+                  <h3 class="notice-mini-title">충청권 내일이음 일자리 박람회 및 현장 면접관 운영 공고</h3>
+                  <time datetime="2026-11-12" class="notice-mini-date">2026.11.12</time>
+                </a>
+              </li>
+              <!-- 데이터 없을 때 (게시글 0건 시 is-hidden 제거하여 노출) -->
+              <li class="no-data is-hidden">등록된 정책홍보 게시글이 없습니다.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">

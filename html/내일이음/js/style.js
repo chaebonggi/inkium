@@ -67,4 +67,41 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
   });
+
+  // 프로젝트 사업소개 버튼 클릭 -> 일자리 정보 카드 탭 전환
+  const industryTabs = document.querySelectorAll('.js-industry-tab');
+  const jobPanels = document.querySelectorAll('.js-job-panel');
+
+  if (industryTabs.length && jobPanels.length) {
+    industryTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const targetIndustry = tab.dataset.industry;
+
+        industryTabs.forEach((btn) => {
+          const isCurrent = btn.dataset.industry === targetIndustry;
+          btn.classList.toggle('is-active', isCurrent);
+          btn.setAttribute('aria-selected', String(isCurrent));
+        });
+
+        jobPanels.forEach((panel) => {
+          panel.classList.toggle('is-hidden', panel.dataset.industry !== targetIndustry);
+        });
+      });
+    });
+  }
+  
+  // 일자리 정보 지역 탭 클릭 -> is-active 온오프 토글
+  const regionTabs = document.querySelectorAll('.js-region-tab');
+
+  if (regionTabs.length) {
+    regionTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        regionTabs.forEach((btn) => {
+          const isCurrent = btn === tab;
+          btn.classList.toggle('is-active', isCurrent);
+          btn.setAttribute('aria-selected', String(isCurrent));
+        });
+      });
+    });
+  }
 });
