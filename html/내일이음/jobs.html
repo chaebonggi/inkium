@@ -158,84 +158,81 @@
           </div>
 
           <div class="job-board-cols" aria-hidden="true">
-            <span class="col-no">번호</span>
-            <span class="col-industry">산업분야</span>
-            <span class="col-info">기업명 / 채용공고명</span>
-            <span class="col-status">접수상태</span>
+            <span class="job-col">번호</span>
+            <span class="job-col">지역</span>
+            <span class="job-col is-left">채용공고명</span>
+            <span class="job-col">등록일 | 조회수</span>
           </div>
 
           <ul class="job-board-list">
             <li class="job-board-item">
               <a href="job-detail.html" class="job-board-link">
                 <span class="col-no">10</span>
-                <span class="col-industry">
-                  <span class="badge-industry badge-bio">첨단바이오헬스</span>
-                </span>
+                <span class="col-region"><i data-lucide="map-pin"></i>대전</span>
                 <div class="col-info">
                   <p class="job-row-corp">(주)바이오헬스랩 · 유성구 대덕테크노밸리</p>
                   <h2 class="job-row-title">바이오 연구개발(R&amp;D) 연구원 모집</h2>
-                  <p class="job-row-region"><i data-lucide="map-pin"></i>대전</p>
                 </div>
-                <span class="col-status">
-                  <span class="badge-recruit">채용중</span>
-                </span>
+                <div class="col-meta">
+                  <time datetime="2026-12-04" class="job-row-date">2026.12.04</time>
+                  <span class="job-meta-sep" aria-hidden="true">|</span>
+                  <span class="job-row-views">248</span>
+                </div>
               </a>
             </li>
 
             <li class="job-board-item">
               <a href="job-detail.html" class="job-board-link">
                 <span class="col-no">9</span>
-                <span class="col-industry">
-                  <span class="badge-industry badge-mobility">미래모빌리티</span>
-                </span>
+                <span class="col-region"><i data-lucide="map-pin"></i>충북</span>
                 <div class="col-info">
                   <p class="job-row-corp">(주)모빌리티테크 · 청주시 청원구 오창과학산단</p>
                   <h2 class="job-row-title">전기차 소프트웨어 개발자 모집</h2>
-                  <p class="job-row-region"><i data-lucide="map-pin"></i>충북</p>
                 </div>
-                <span class="col-status">
-                  <span class="badge-recruit">채용중</span>
-                </span>
+                <div class="col-meta">
+                  <time datetime="2026-12-03" class="job-row-date">2026.12.03</time>
+                  <span class="job-meta-sep" aria-hidden="true">|</span>
+                  <span class="job-row-views">319</span>
+                </div>
               </a>
             </li>
 
             <li class="job-board-item">
               <a href="job-detail.html" class="job-board-link">
                 <span class="col-no">8</span>
-                <span class="col-industry">
-                  <span class="badge-industry badge-bio">첨단바이오헬스</span>
-                </span>
+                <span class="col-region"><i data-lucide="map-pin"></i>세종</span>
                 <div class="col-info">
                   <p class="job-row-corp">(주)세종바이오 · 집현동 세종테크밸리</p>
                   <h2 class="job-row-title">바이오 생산(배양) 담당자 채용</h2>
-                  <p class="job-row-region"><i data-lucide="map-pin"></i>세종</p>
                 </div>
-                <span class="col-status">
-                  <span class="badge-recruit">채용중</span>
-                </span>
+                <div class="col-meta">
+                  <time datetime="2026-12-01" class="job-row-date">2026.12.01</time>
+                  <span class="job-meta-sep" aria-hidden="true">|</span>
+                  <span class="job-row-views">184</span>
+                </div>
               </a>
             </li>
 
             <li class="job-board-item">
               <a href="job-detail.html" class="job-board-link">
                 <span class="col-no">7</span>
-                <span class="col-industry">
-                  <span class="badge-industry badge-mobility">미래모빌리티</span>
-                </span>
+                <span class="col-region"><i data-lucide="map-pin"></i>충남</span>
                 <div class="col-info">
                   <p class="job-row-corp">(주)충남이브이파워 · 아산시 탕정 디스플레이·모빌리티 단지</p>
                   <h2 class="job-row-title">자율주행 전장부품 설계 엔지니어</h2>
-                  <p class="job-row-region"><i data-lucide="map-pin"></i>충남</p>
                 </div>
-                <span class="col-status">
-                  <span class="badge-recruit">상시채용</span>
-                </span>
+                <div class="col-meta">
+                  <time datetime="2026-11-29" class="job-row-date">2026.11.29</time>
+                  <span class="job-meta-sep" aria-hidden="true">|</span>
+                  <span class="job-row-views">206</span>
+                </div>
               </a>
             </li>
 
             <!-- 데이터 없을 때 (공고 0건 시 is-hidden 제거하여 노출) -->
             <li class="no-data is-hidden">등록된 채용공고가 없습니다.</li>
           </ul>
+          
           <!-- 페이징 -->
           <nav class="board-pagination" aria-label="페이지 이동">
             <button type="button" class="page-btn is-prev is-disabled" aria-label="이전 페이지" disabled>
